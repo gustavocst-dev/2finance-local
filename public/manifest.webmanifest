@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "2finance",
+  "short_name": "2finance",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#062629",
+  "theme_color": "#062629",
+  "icons": [
+    { "src": "/assets/brand/2fin-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/brand/2fin-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
